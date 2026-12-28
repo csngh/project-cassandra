@@ -27,7 +27,7 @@ Cassandra (Cassie for short) lives in your menu bar. Say her name, or double-tap
 
 ## Watch the film
 
-https://github.com/user-attachments/assets/3f59a60a-ef95-4c33-ae0f-806cdd263b74
+https://github.com/user-attachments/assets/1961ead3-7fbc-43be-9f47-9f454f4fbe38
 
 <div align="center"><sub>Sound on. The galaxy, the deck and her voice are the real thing. The Mac windows around them are drawn for the film.</sub></div>
 
