@@ -1,56 +1,92 @@
 <div align="center">
 
-<img src="docs/brand/icon.png" alt="Project Cassandra" width="140">
+<img src="docs/brand/icon.png" alt="Project Cassandra" width="120">
 
 # Project Cassandra
 
-### Your second brain, alive.
+### Your second brain, alive. On your own Mac.
 
-A voice-first personal AI companion for your Mac. She remembers what you tell her, finds what you need instantly,<br>
-and talks to you like she actually knows you. Everything she knows stays as files you own, on your Mac.
+A personal AI companion that works your Mac, remembers what matters, and answers out loud.<br>
+Private and local at heart: her memory already lives on your Mac, and her thinking is moving there next.
 
-![macOS](https://img.shields.io/badge/macOS-menu--bar%20app-000000?logo=apple&logoColor=white)
-![iPhone hub](https://img.shields.io/badge/iPhone%20hub-optional-000000?logo=apple&logoColor=white)
-![Voice](https://img.shields.io/badge/voice-on%20your%20Mac-3B5BDB)
+![Voice: on your Mac](https://img.shields.io/badge/voice-on%20your%20Mac-3B5BDB)
+![Memory: on your Mac](https://img.shields.io/badge/memory-on%20your%20Mac-3B5BDB)
+![Thinking: moving to your Mac](https://img.shields.io/badge/thinking-moving%20to%20your%20Mac-F2C48A)
+![Status: in development](https://img.shields.io/badge/status-in%20development-555555)
 
-[Highlights](#highlights) &nbsp;·&nbsp; [A closer look](#a-closer-look) &nbsp;·&nbsp; [What she can do](#what-she-can-do) &nbsp;·&nbsp; [Privacy and safety](#privacy-and-safety) &nbsp;·&nbsp; [Using Cassandra](#using-cassandra) &nbsp;·&nbsp; [Questions](#questions)
+<img src="docs/screenshots/hero.webp" alt="A flight into a galaxy of memories: one lights up with its links, then everything falls into Cassandra, a glowing orb, and bursts apart into the galaxy again" width="100%">
 
-https://github.com/user-attachments/assets/3f59a60a-ef95-4c33-ae0f-806cdd263b74
+[Watch the film](#watch-the-film) &nbsp;·&nbsp; [What she can do](#what-she-can-do) &nbsp;·&nbsp; [Private and local](#private-and-local) &nbsp;·&nbsp; [A closer look](#a-closer-look) &nbsp;·&nbsp; [Where it stands](#where-it-stands) &nbsp;·&nbsp; [Questions](#questions)
 
 </div>
 
 > [!NOTE]
-> **Project Cassandra is under development and closed source.** This page shows what it does. The app will be published soon.
+> **In development and closed source.** This page shows what Cassandra is and where she is going. The app is not released yet.
 
-<br>
+Cassandra (Cassie for short) lives in your menu bar. Say her name, or double-tap and hold the right ⌘ key, and talk. She answers out loud, and she remembers: the race you signed up for, who you are running it with, and how you like your answers.
 
-Cassandra (Cassie for short) lives in your menu bar. Say her name, or double-tap and hold the right ⌘ key, and talk. She listens, thinks and answers out loud, while a small card at the top right of your screen, the **Cassie deck**, shows your words as you speak and writes her answer as she says it.
+## Watch the film
+
+https://github.com/user-attachments/assets/3f59a60a-ef95-4c33-ae0f-806cdd263b74
+
+<div align="center"><sub>Sound on. The galaxy, the deck and her voice are the real thing. The Mac windows around them are drawn for the film.</sub></div>
+
+## What she can do
 
 <div align="center">
 
-<img src="docs/screenshots/hero-orb.gif" alt="A galaxy of notes gathers into a glowing orb as Cassandra listens, ripples while she answers, then breaks apart into notes again" width="100%">
+<img src="docs/screenshots/does.jpg" alt="Four things said to Cassandra: a message rewritten to be friendlier, a dinner added to the calendar, a ring drawn around the Export button, and a card asking before 14 files go to the Trash" width="100%">
 
 </div>
 
-## Highlights
+**Talk like a person.** Call her, interrupt her, change the subject. If you cut her off, she remembers what she had not said yet, and finishes only if it still matters.
 
-<table>
-  <tr>
-    <td width="33%" valign="top"><b>🎙&nbsp; Voice, on your Mac</b><br>Say "Cassandra", or hold the right ⌘ key. Your speech is turned into text and spoken back on your Mac. Interrupt her any time.</td>
-    <td width="33%" valign="top"><b>🌌&nbsp; Your memory, drawn as a galaxy</b><br>Your second brain is your own notes and memories. The galaxy is a beautiful way to see them: each star is one memory, and related ones sit together.</td>
-    <td width="33%" valign="top"><b>🪟&nbsp; The Cassie deck</b><br>A card at the top right shows your words live and her answer as she speaks, a few lines at a time like a teleprompter.</td>
-  </tr>
-  <tr>
-    <td valign="top"><b>📱&nbsp; An old iPhone as her display</b><br>An optional iPhone app shows her orb, the time, internet speed, battery and disk, and her reply as a caption.</td>
-    <td valign="top"><b>🧠&nbsp; She learns who you are</b><br>Tell her once, "keep answers short" or "call me boss", and she keeps it. You can see what she remembers about you and undo it.</td>
-    <td valign="top"><b>🔒&nbsp; Honest and private</b><br>Your memories are plain files you own. She never invents a memory or an action, and anything risky asks you first.</td>
-  </tr>
-  <tr>
-    <td valign="top"><b>🖐&nbsp; She works your Mac</b><br>Opens and moves windows, clicks and types in other apps, drives your browser, plays Spotify and more. Anything risky asks you first on a card.</td>
-    <td valign="top"><b>⚡&nbsp; Instant commands</b><br>"Open Notes", "Chrome on the left" and "scroll down" are done in a blink, in her voice.</td>
-    <td valign="top"><b>🔁&nbsp; She learns your routines</b><br>Do something once and the same words later repeat it. "When I say work mode, open Mail and Notes" teaches her a name.</td>
-  </tr>
-</table>
+**Remember.** Tell her something once. She keeps it as a small file you can read, edit or delete, and finds it later even when you use other words. "When is my sister's birthday?" finds the note that says "Mia, my sibling, was born on 4 May".
+
+**Learn how you like things.** "Keep your answers short" is enough. You can see everything she has learned about you, and undo it.
+
+**Work your Mac.** Open apps, arrange windows, play music, read a web page, add a calendar event, set a timer or a reminder. Simple commands such as "open Notes" or "Chrome on the left" run at once, without any AI model.
+
+**Repeat your routines.** "When I say work mode, open Mail and Notes" teaches her a phrase. "Every weekday at 9, tell me my day" runs on its own.
+
+**Help with what is on screen.** Select some text and say "make this friendlier". Ask "where do I click?" and she marks the spot.
+
+### Safe by default
+
+- **She asks first.** Sending, deleting, buying, changing files and any command she does not know to be harmless wait for your yes on a card. No answer means no.
+- **She does not pretend.** A reply that claims something was done is checked against what really happened before she says it.
+- **Some things she never does**, such as erasing a disk or running as administrator.
+- **She does not keep** passwords, card numbers or other sensitive details about you in what she learns.
+
+### Talking to her
+
+| You want to | Say or do |
+|---|---|
+| Start | "Cassandra" or "Cassie", or double-tap and hold the right ⌘ key |
+| Interrupt | Just talk over her |
+| Stop | "That's all", "goodbye", or press `Esc` |
+| See your memory | "Show me your dashboard" |
+| Change the subject | "New chat", or "switch to the one about the trip" |
+
+## Private and local
+
+Most assistants live on someone else's computer. The things you would tell a second brain, such as who matters to you, what you plan and what you forget, are the things that should not have to leave yours.
+
+That is the idea Cassandra is built around, and most of it already works that way:
+
+| | Where it happens | |
+|---|---|---|
+| **Hearing her name** | On your Mac | ✅ |
+| **Turning your speech into text** | On your Mac, with whisper.cpp | ✅ |
+| **Her voice** | On your Mac, with Kokoro | ✅ |
+| **Your memories** | Plain files on your Mac, one per memory | ✅ |
+| **Finding a memory by meaning** | On your Mac, with a small model | ✅ |
+| **Backups** | A daily copy in a folder you choose | ✅ |
+| **Thinking of the answer** | The AI model you choose, usually in the cloud | 🟡 next |
+
+**The honest part.** Today, when she thinks with a cloud model, that model receives your words, the titles of your notes, the notes and facts she uses for the answer, and a little context such as your next calendar events. Your recorded voice and the full text of your other notes stay on your Mac. If you ask her to search the web or play a song, those requests go online too.
+
+**Where it is going.** Her thinking is moving onto your Mac too, so that a question, the memory behind it and the answer never have to leave the room. She can already be switched to a local model through Ollama, as an early option. Making a local model good enough to be her everyday mind is the main goal of the project.
 
 ## A closer look
 
@@ -58,142 +94,79 @@ Cassandra (Cassie for short) lives in your menu bar. Say her name, or double-tap
 
 **Your memory, as a galaxy**
 
-<img src="docs/screenshots/galaxy.png" alt="Cassandra's dashboard: 200 memories drawn as stars, with related ones linked together, on a deep space-blue sky" width="860">
+<img src="docs/screenshots/galaxy.jpg" alt="The dashboard: 200 memories drawn as glowing neurons around Cassandra, who sleeps as a light in the middle" width="100%">
 
-<sub>This is how you see your memory. Every star is one note or fact she keeps, and the lines join related ones.</sub>
+<sub>Every light is one memory. Cassandra sleeps in the middle. The nearer a memory is to her, the more recently it changed.</sub>
+
+<br><br>
+
+**Ask, and the memories come out of her**
+
+<img src="docs/screenshots/answer.jpg" alt="Cassandra as an orb, with the memories 'Anna' and 'Lisbon half marathon' coming out of her next to her answer about the race" width="100%">
+
+<sub>You see which memories an answer came from.</sub>
+
+<br><br>
+
+**Open any of them**
+
+<img src="docs/screenshots/memory.jpg" alt="The memory 'Health and fitness' selected in the galaxy, its links lit up and a card listing related memories" width="100%">
+
+<sub>Its links light up. Read it, follow it, change it.</sub>
+
+<br><br>
+
+**The Cassie deck**
+
+<img src="docs/screenshots/deck.jpg" alt="The Cassie deck in four states: listening, thinking, speaking, and asking permission before moving files to the Trash" width="100%">
+
+<sub>A small card at the top right of your screen, whatever you are working in.</sub>
+
+<br><br>
+
+**An old iPhone as her display**
+
+<img src="docs/screenshots/hub.jpg" alt="The Cassie hub on an iPhone, at rest with the time and Mac gauges, and while she speaks with her reply as a caption" width="100%">
+
+<sub>Optional. It only shows; it does not listen, and it never receives your memories.</sub>
 
 <br>
 
-<table>
-  <tr>
-    <td align="center"><img src="docs/screenshots/memory-card.png" width="420" alt="A memory card open for 'Lisbon half marathon', listing its related notes"><br><b>A memory</b><br><sub>what it links to, edit in place</sub></td>
-    <td align="center"><img src="docs/screenshots/settings.png" width="420" alt="The Cassandra Settings window with the Listening pane open"><br><b>Settings</b><br><sub>a real Mac window with a sidebar</sub></td>
-  </tr>
-</table>
-
-**The Cassie deck**: listening, then speaking
-
-<table>
-  <tr>
-    <td valign="middle" align="center"><img src="docs/screenshots/cassie-deck-listening.png" width="420" alt="The Cassie deck while listening: her orb, and your words as you speak"></td>
-    <td valign="middle" align="center"><img src="docs/screenshots/cassie-deck-speaking.png" width="420" alt="The Cassie deck while speaking: her orb, your question and her answer"></td>
-  </tr>
-  <tr>
-    <td valign="top" align="center"><b>Listening</b><br><sub>your words appear as you speak</sub></td>
-    <td valign="top" align="center"><b>Speaking</b><br><sub>her answer is written as she says it</sub></td>
-  </tr>
-</table>
-
-**The iPhone hub**
-
-<table>
-  <tr>
-    <td align="center"><img src="docs/screenshots/hub-rest.png" width="430" alt="The Cassie hub on an iPhone: the orb with her name, the time, and tiles for internet speed, Mac battery and free disk"><br><b>At rest</b><br><sub>orb, time, internet, battery, disk</sub></td>
-    <td align="center"><img src="docs/screenshots/hub-caption.png" width="430" alt="The same screen while she speaks: the orb has moved up and her reply appears under it"><br><b>While she speaks</b><br><sub>her reply as a caption</sub></td>
-  </tr>
-</table>
-
-<sub>The screenshots use a made-up sample set of notes, not real ones.</sub>
+<sub>Everything on this page was made with invented notes, people and numbers.</sub>
 
 </div>
 
-<br>
+## Where it stands
 
-## What she can do
-
-### Your memory, drawn as a galaxy
-
-What she knows about you is your memory: your notes, and the facts and preferences she learns, kept as plain files on your Mac. The galaxy is just a beautiful way to look at them. Every star is one memory, and related ones drift into constellations, with the most connected ideas glowing brightest. Click a star to read it, see what it links to and edit it in place, or press `⌘K` to search. When she answers, she flies to the memories she used.
-
-### Voice, entirely on your Mac
-
-- **Say "Cassandra" or "Cassie"**, or **double-tap and hold the right ⌘ key** from anywhere and let go when you're done.
-- Your speech is turned into text and spoken back on your Mac. Nothing is sent anywhere until she's addressed, and then only the text of what you said goes to the AI.
-- **Interrupt her** whenever you like. She remembers what she had and hadn't said, and finishes only if you still need it.
-- **End a conversation** by saying "that's all", "thanks", "goodbye" or "stop listening", or press `Esc`.
-- **Chats by voice:** "new chat", "switch to the one about my passport", "list my chats".
-
-### She learns who you are
-
-Tell her "keep your answers short" or "call me boss" once, and she keeps it. Instructions, preferences and facts become part of her own memory, separate from your notes and visible any time. Forget or restore anything.
-
-### She works your Mac
-
-Everything here is spoken, with no buttons.
-
-- **Windows and apps.** Open, quit and move apps by name, even when misheard ("Chrome on my big screen", "Terminal on the left and Code on the right"). She checks every move and reports it, never assumes.
-- **Other apps' controls.** She can click, type, press keys, scroll, drag and use menus in other apps, including the menu-bar icons at the top right (Wi-Fi, Bluetooth, battery). She can type at your text cursor, and rewrite or insert text into the field you were in.
-- **Your browser.** Search the web, read a page, and click or fill in a page in your own tab, without moving your mouse or stealing focus.
-- **The screen.** "Explain this" uses what you've selected. "Where do I click?" draws boxes, arrows and labels on your screen, one step at a time, or lights a ring on the spot. "Explain it and draw it" builds a diagram with math. You can mark something on screen yourself and ask about it.
-- **Spotify.** Play your playlists, songs, albums or artists, and add a song to the queue.
-- **People and you.** She looks people up in Contacts ("my brother") and keeps short facts about you, like contact details, places and preferences, to fill in forms. You can import your own card from Contacts and Mail, and forget any of it.
-- **Time.** Add, move and delete calendar events (existing ones always ask first), and set reminders. Routines ("every weekday at 9, tell me my day") and watches ("tell me when the build finishes") run on their own.
-- **Commands and settings.** She can run a command for you, change her own settings by voice ("turn off drawings"), and look back at what you asked before.
-
-### Instant commands
-
-A sentence that is just "open X", "close X", "put X on the left", "search for X", "play X", "scroll down" or "press escape" is done at once, in her voice ("Done, boss.").
-
-### She learns your routines
-
-When she does something right, the steps are saved, and the same words later repeat them. "When I say work mode, open Mail and Notes" teaches her a name. Say "no, I meant …" and she unlearns the wrong one.
-
-### An old iPhone as her display
-
-An old iPhone on a shelf becomes Cassandra's always-on screen. It shows her orb, the time, your Mac's internet speed, battery and free disk, and **her reply as a caption**, in step with her voice. If your Mac or Cassandra stops, the whole screen turns grey. It only displays: the phone doesn't listen.
-
-### And more
-
-- **Reads your Apple Notes** (read-only), and can create real calendar events and reminders when you ask.
-- **Sees your screens** when you ask ("what's on my screen?"), across multiple displays.
-- **Notices the moment:** she knows your Mac's battery, what's on your calendar in the next day and how long it's been since you last spoke, and may remark on it in her own voice, or say nothing.
-- **Her personality is one plain-text file** you can rewrite however you like.
-
-## Privacy and safety
-
-- **An Allow card** appears before anything that sends, deletes, buys, confirms, changes a file or runs another program. No answer in a minute means No.
-- **Some things are always blocked.** She can't run deleting, shutdown or other dangerous commands.
-- **Passwords:** she types into a password field only if you asked for exactly that.
-- **Safe mode** is on by default. She can turn it on by voice, never off.
-- **Your words only:** she saves facts about you only from what you said in the chat, and never anything sensitive such as cards, passwords, health or money.
-- **Your files, your Mac.** Your memories are plain files that stay on your Mac. Only the text of what you say, and the notes she reads to answer, go to the AI service you choose.
-
-## Using Cassandra
-
-| You want to | Do this |
+| | |
 |---|---|
-| Start talking | Say "Cassandra" or "Cassie", or double-tap and hold the right ⌘ key |
-| Stop her mid-sentence | Just talk over her |
-| End the conversation | Say "that's all" or "goodbye", or press `Esc` |
-| See your memory | Say "show me your dashboard" to open the galaxy of your notes |
-| Start or switch chats | "New chat", "switch to the one about …", "list my chats" |
-| Open or arrange windows | "Open Notes", "Chrome on the left and Terminal on the right" |
-| Set a routine | "Every weekday at 9, tell me my calendar" |
-
-## Good to know
-
-- **You'll need** a Mac, a microphone, and your own account with an AI service.
-- **Coming later.** Background helpers, meeting notes and dictating text into any app are planned, not built yet.
+| **In daily use** | Voice, the deck, memory, the galaxy, the iPhone display |
+| **Built, being tested on a real Mac** | Working other apps, windows, music and calendar; the newest looks and speed-ups shown here |
+| **Next** | A local model as her everyday mind; an encrypted backup outside your Mac |
 
 ## Questions
 
-**Is it released?**
-Not yet. Project Cassandra is under development and closed source. It will be published soon.
+**Can I install it?**
+Not yet. It is in development and closed source. Star or watch this repo to hear when that changes.
 
-**Does everything go to the cloud?**
-No. Voice and your memories stay on your Mac. Only the text of what you say to her, and the notes she reads to answer, go to the AI service you choose.
+**Does it work without the internet?**
+Partly. Listening, speaking, your memories and simple commands do not need it. Her thinking does, unless you switch to a local model.
 
-**Can she do things without asking?**
-Only safe, everyday things such as opening an app. Anything that sends, deletes, buys, changes a file or runs a program asks first.
+**Is anything sent to the makers of Cassandra?**
+No. There is no Cassandra account and no Cassandra server. With a cloud model, she talks directly to that provider with your own key.
 
-**Is the galaxy the app?**
-No. The galaxy is a picture of your memory, the notes and facts she keeps about you. She is a voice assistant that lives in your menu bar, and the galaxy is the dashboard where you can see and edit what she remembers.
+**What do I need?**
+A Mac with a microphone. Until local thinking is ready, also your own account with an AI provider. The iPhone is optional.
 
-**Do I need the iPhone?**
-No. The iPhone display is optional.
+**Is the galaxy just for show?**
+It is your real memory, drawn. The drifting dust and the travelling lights are decoration; every glowing neuron is something she remembers.
 
 <br>
 
 <div align="center">
+
+**Private by design. Yours to keep.**
+
 <sub>Developed by Chetan Singh</sub>
+
 </div>
